@@ -1,0 +1,49 @@
+{
+  "instrumentos": [
+    {
+      "id": 1,
+      "nombre": "Guitarra Acústica Dreadnought",
+      "familia": "cuerda",
+      "anioFabricacion": 2019,
+      "estadoConservacion": "bueno",
+      "enEstuche": true,
+      "notas": "Tapa de abeto macizo, cuerdas recién cambiadas."
+    },
+    {
+      "id": 2,
+      "nombre": "Saxofón Alto Mib",
+      "familia": "viento",
+      "anioFabricacion": 2022,
+      "estadoConservacion": "nuevo",
+      "enEstuche": true,
+      "notas": "Incluye boquilla de serie y correa acolchada."
+    },
+    {
+      "id": 3,
+      "nombre": "Cajón Flamenco de Abedul",
+      "familia": "percusion",
+      "anioFabricacion": 2017,
+      "estadoConservacion": "a_reparar",
+      "enEstuche": false,
+      "notas": "Bordón interior flojo y ligera marca en la esquina inferior."
+    },
+    {
+      "id": 4,
+      "nombre": "Piano Digital Contrapesado 88 Teclas",
+      "familia": "teclado",
+      "anioFabricacion": 2023,
+      "estadoConservacion": "nuevo",
+      "enEstuche": false,
+      "notas": "Uso en estudio doméstico, incluye pedal sustain."
+    },
+    {
+      "id": 5,
+      "nombre": "Violín 4 con Arco",
+      "familia": "cuerda",
+      "anioFabricacion": 2009,
+      "estadoConservacion": "bueno",
+      "enEstuche": true,
+      "notas": "Barniz satinado, ideal para conservatorio o ensayo."
+    }
+  ]
+}
